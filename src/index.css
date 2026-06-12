@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", "Tajawal", system-ui, -apple-system, sans-serif;
+  --font-display: "Tajawal", "Cairo", sans-serif;
+  
+  /* Modern Antique Gold of Professional Polish (#B59410) */
+  --color-gold-50: #faf8f3;
+  --color-gold-100: #f5efe0;
+  --color-gold-200: #eae1c5;
+  --color-gold-300: #d8c9a3;
+  --color-gold-400: #b59410;
+  --color-gold-500: #a1820b;
+  --color-gold-600: #856a09;
+  --color-gold-700: #685207;
+  --color-gold-800: #4c3c05;
+  --color-gold-900: #382c04;
+  --color-gold-950: #1b1502;
+  
+  /* Rich Deep Slate Navy of Professional Polish (#2D3142) */
+  --color-charcoal-50: #f5f6f8;
+  --color-charcoal-100: #eaecef;
+  --color-charcoal-200: #d1d5df;
+  --color-charcoal-300: #abb1c8;
+  --color-charcoal-400: #7a82a8;
+  --color-charcoal-500: #575e84;
+  --color-charcoal-600: #3f4461;
+  --color-charcoal-700: #35394f;
+  --color-charcoal-800: #2d3142;
+  --color-charcoal-900: #262938;
+  --color-charcoal-950: #181a24;
+}
+
+body {
+  font-family: var(--font-sans);
+  direction: rtl;
+  text-align: right;
+  background-color: #f9f7f2; /* Professional Polish Warm Alabaster */
+}
+
+/* Custom Scrollbar for Luxury Experience */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #eae8e3;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold-400);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-600);
+}

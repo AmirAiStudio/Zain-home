@@ -1,0 +1,6 @@
+{
+  "name": "زين هوم للمفروشات الراقية",
+  "description": "صفحة هبوط متجر زين هوم للمفروشات والمنسوجات الراقية مع معرض صور تفاعلي للمنتجات وجلسات استشارية لتنسيق الأثاث والستائر والمفارش.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
